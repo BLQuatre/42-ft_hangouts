@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/nav_graph"
+    app:startDestination="@id/contactListFragment">
+
+    <fragment
+        android:id="@+id/contactListFragment"
+        android:name="fr.clems.hangouts.ui.ContactListFragment"
+        android:label="Contacts"
+        tools:layout="@layout/fragment_contact_list">
+        <action
+            android:id="@+id/action_contactListFragment_to_contactDetailFragment"
+            app:destination="@id/contactDetailFragment" />
+        <action
+            android:id="@+id/action_contactListFragment_to_addEditContactFragment"
+            app:destination="@id/addEditContactFragment" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/contactDetailFragment"
+        android:name="fr.clems.hangouts.ui.ContactDetailFragment"
+        android:label="Contact Details"
+        tools:layout="@layout/fragment_contact_detail">
+        <argument
+            android:name="contactId"
+            app:argType="integer" />
+        <action
+            android:id="@+id/action_contactDetailFragment_to_addEditContactFragment"
+            app:destination="@id/addEditContactFragment" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/addEditContactFragment"
+        android:name="fr.clems.hangouts.ui.AddEditContactFragment"
+        android:label="{title}"
+        tools:layout="@layout/fragment_add_edit_contact">
+        <argument
+            android:name="contactId"
+            android:defaultValue="-1"
+            app:argType="integer" />
+        <argument
+            android:name="title"
+            app:argType="string" />
+    </fragment>
+</navigation>

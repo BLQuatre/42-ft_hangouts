@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Neon accent palette -->
+    <color name="neon_cyan">#00F5FF</color>
+    <color name="neon_cyan_dim">#003D4A</color>
+    <color name="neon_magenta">#FF0099</color>
+    <color name="neon_magenta_dim">#400027</color>
+    <color name="neon_red">#FF2050</color>
+
+    <!-- Background scale (deep space) -->
+    <color name="bg_deep">#06060F</color>
+    <color name="bg_surface">#0C0C20</color>
+    <color name="bg_card">#0F0F2A</color>
+
+    <!-- Text -->
+    <color name="text_primary">#E0E0FF</color>
+    <color name="text_secondary">#707090</color>
+
+    <!-- Utility -->
+    <color name="transparent">#00000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="black">#FF000000</color>
+</resources>

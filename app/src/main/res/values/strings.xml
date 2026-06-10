@@ -1,0 +1,6 @@
+<resources>
+    <string name="app_name">Hangouts</string>
+    <string name="welcome_message">Welcome to Hangouts!</string>
+    <string name="placeholder_contacts">No contacts yet. Tap + to add one.</string>
+    <string name="add_contact">Add new contact</string>
+</resources>
